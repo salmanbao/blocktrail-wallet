@@ -14,3 +14,4 @@ platforms/ios/BlockTrail Wallet.xcodeproj/project.xcworkspace/xcuserdata/*
 platforms/ios/BlockTrail Wallet.xcodeproj/xcuserdata/*
 platforms/ios/BlockTrail Wallet.xcodeproj/project.xcworkspace/xcshareddata/*
 platforms/ios/CordovaLib/CordovaLib.xcodeproj/xcuserdata/*
+config.bat
