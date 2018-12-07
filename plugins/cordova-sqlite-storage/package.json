@@ -63,7 +63,7 @@
     "url": "git+https://github.com/litehelpers/Cordova-sqlite-storage.git"
   },
   "scripts": {
-    "start": "node scripts/prepareSpec.js"
+    "start": "node init && node scripts/prepareSpec.js"
   },
   "version": "2.5.1"
 }
